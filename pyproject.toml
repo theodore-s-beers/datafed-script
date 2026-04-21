@@ -9,6 +9,6 @@ dependencies = [
   "mypy>=1.15.0",
   "protobuf>=6.30.1",
   "pyright>=1.1.396",
-  "python-dotenv>=1.0.1",
+  "python-dotenv>=1.2.2",
   "ruff>=0.11.0",
 ]
