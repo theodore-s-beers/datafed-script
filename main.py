@@ -3,7 +3,7 @@ import sys
 from dataclasses import dataclass
 from typing import Optional, cast
 
-from datafed.CommandLib import API  # type: ignore
+from datafed.CommandLib import API
 from dotenv import load_dotenv
 
 #
